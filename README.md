@@ -14,22 +14,23 @@ Plataforma web para digitalizar la agenda de citas y la gestión de clientes de 
 - **Propiedad de los datos:** base de datos propia del negocio, sin intermediarios, conforme al RGPD.
 - **Despliegue ligero:** contenedores Docker con Nginx como proxy inverso y SSL/TLS con Let's Encrypt.
 
-Stack inicial propuesto: React (frontend), Laravel (backend), Docker y Nginx. Puede cambiar en fases posteriores.
+Stack definido en la Fase 2: React + Vite (frontend), Laravel + Sanctum (API), MySQL, Docker Compose, Nginx y Certbot (Let's Encrypt).
 
 ## Fases del proyecto
 
 | Fase | Contenido | Estado | Documentación |
 |------|-----------|--------|---------------|
 | 1 | Identificación de necesidades, viabilidad, marco legal y ayudas (Kit Digital) | ✅ Entregada | [Fase 1 — Identificación de Necesidades](docs/fase-1-identificacion-de-necesidades/Fase_1_-_Identificación_de_Necesidades.pdf) |
-| 2 | Stack tecnológico, modelo Entidad/Relación e infraestructura contenerizada | ⏳ Pendiente | — |
-| 3 | Desarrollo frontend y backend, base de datos y servidores seguros (SSL/TLS) | ⏳ Pendiente | — |
-| 4 | Pruebas de carga, control de accesos por rol y validación funcional | ⏳ Pendiente | — |
+| 2 | Viabilidad técnica, objetivos y recursos, temporalización y presupuesto | ✅ Redactada | [Fase 2 — Viabilidad y Planificación](docs/fase-2-viabilidad-y-planificacion/Fase_2_-_Viabilidad_y_Planificación.pdf) |
+| 3 | Diseño detallado (E/R y bocetos), desarrollo frontend y backend, y despliegue con SSL/TLS | ⏳ Pendiente | — |
+| 4 | Pruebas de carga, control de accesos por rol, validación y documentación final (plazo: 27 de mayo de 2027) | ⏳ Pendiente | — |
 
 ## Estructura del repositorio
 
 ```
 ├── docs/
-│   └── fase-1-identificacion-de-necesidades/
+│   ├── fase-1-identificacion-de-necesidades/
+│   └── fase-2-viabilidad-y-planificacion/
 └── README.md
 ```
 
